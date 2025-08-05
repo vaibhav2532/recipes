@@ -1,0 +1,155 @@
+/* Base Styles for Desktop or larger screens */
+#loading {
+    text-align: center;
+    font-size: 20px;
+    color: #333;
+    display: none;  /* Hidden by default */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#generate {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#generate:hover {
+    background-color: #45a049;
+}
+
+/* Removing the box styles: no border, no background */
+#displayrecepies {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: transparent;  /* No background color */
+    font-family: Arial, sans-serif;
+}
+
+.receipe-title {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.recipe-image {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 5px 0;
+}
+
+/* Media Queries for Responsiveness */
+
+/* For smaller devices (Mobile Phones) */
+@media (max-width: 600px) {
+    #generate {
+        font-size: 16px;
+        padding: 12px 18px;
+    }
+
+    .receipe-title {
+        font-size: 1.6em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    #displayrecepies {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    #loading {
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    .recipe-image {
+        max-width: 90%;
+    }
+}
+
+/* For Medium Devices (Tablets) */
+@media (max-width: 768px) {
+    #generate {
+        font-size: 18px;
+        padding: 14px 22px;
+    }
+
+    .receipe-title {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+    }
+
+    #displayrecepies {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    #loading {
+        font-size: 20px;
+        padding: 18px;
+    }
+
+    .recipe-image {
+        max-width: 95%;
+    }
+}
+
+/* For Large Devices (Desktop and larger screens) */
+@media (min-width: 1024px) {
+    #generate {
+        font-size: 20px;
+        padding: 15px 30px;
+    }
+
+    .receipe-title {
+        font-size: 2.2em;
+    }
+
+    h2 {
+        font-size: 1.6em;
+    }
+
+    #displayrecepies {
+        padding: 25px;
+        font-size: 18px;
+    }
+
+    #loading {
+        font-size: 22px;
+        padding: 20px;
+    }
+
+    .recipe-image {
+        max-width: 80%;
+    }
+}
